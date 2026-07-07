@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es" class="h-full bg-[#0b0f19] text-slate-100 antialiased">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUCVEX AI Operations - Diagnóstico de Eficiencia</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#2563eb', // El azul brillante de tus CTAs
+                            dark: '#0b0f19', // Tu fondo oscuro de marca
+                            slate: '#0f172a',
+                            green: '#10b981'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="h-full font-sans flex flex-col justify-between">
+
+    <!-- HEADER MINIMALISTA (Estilo Lucvex) -->
+    <header class="border-b border-slate-800/60 bg-[#0b0f19]/80 backdrop-blur-md sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <span class="text-xl font-extrabold tracking-tight text-white">LUCVEX</span>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-brand-blue/10 text-brand-blue border border-brand-blue/20">AI Operations</span>
+            </div>
+            <div class="text-xs text-slate-400 font-medium bg-slate-800/50 px-3 py-1.5 rounded-full border border-slate-700/50 flex items-center gap-1.5">
+                <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Soporte Académico Activo
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL MULTI-ESTADO -->
+    <main class="flex-grow flex items-center justify-center px-4 py-8 max-w-4xl mx-auto w-full">
+        
+        <!-- ================= FASE 1: LANDING DE ENTRADA ================= -->
+        <section id="step-landing" class="w-full text-center space-y-8 py-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-blue/10 border border-brand-blue/20 text-xs font-semibold text-brand-blue uppercase tracking-wider">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                Diagnóstico de Infraestructura Operativa
+            </div>
+            
+            <div class="space-y-4 max-w-2xl mx-auto">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                    Transforma la operación de tu negocio con <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-400">Infraestructura IA</span>.
+                </h1>
+                <p class="text-lg text-slate-400 leading-relaxed font-light">
+                    Mide tus fugas de tiempo, ineficiencias en la recepción de llamadas y costes operativos en menos de 3 minutos. Diseñaremos tu hoja de ruta personalizada de optimización tecnológica.
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                <button onclick="startQuiz()" class="w-full sm:w-auto px-8 py-4 bg-brand-blue hover:bg-blue-700 text-white font-bold rounded-xl transition duration-300 shadow-lg shadow-brand-blue/20 flex items-center justify-center gap-2 group transform hover:-translate-y-0.5">
+                    Iniciar Test de Diagnóstico
+                    <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+
+            <!-- Beneficios rápidos -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 pt-12 text-left max-w-3xl mx-auto border-t border-slate-800/50">
+                <div class="p-3">
+                    <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Tiempo Estimado</p>
+                    <p class="text-sm font-semibold text-slate-200 mt-1">~3 Minutos de análisis</p>
+                </div>
+                <div class="p-3">
+                    <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Enfoque de Negocio</p>
+                    <p class="text-sm font-semibold text-slate-200 mt-1">Automatización y Costes</p>
+                </div>
+                <div class="p-3 col-span-2 md:col-span-1">
+                    <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Entregable Técnico</p>
+                    <p class="text-sm font-semibold text-slate-200 mt-1">Hoja de ruta personalizada</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FASE 2: CUESTIONARIO INTERACTIVO ================= -->
+        <section id="step-quiz" class="hidden w-full max-w-xl bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 md:p-8 shadow-xl relative overflow-hidden">
+            <!-- Barra de Progreso Superior -->
+            <div class="absolute top-0 left-0 right-0 h-1 bg-slate-800">
+                <div id="progress-bar" class="h-full bg-brand-blue transition-all duration-300" style="width: 20%;"></div>
+            </div>
+            
+            <div class="flex justify-between items-center mb-6 text-xs text-slate-400 font-medium">
+                <span class="bg-slate-800/80 px-2.5 py-1 rounded-full border border-slate-700/50" id="question-counter">Pregunta 1 de 5</span>
+                <span class="text-brand-blue" id="progress-percentage">20% Completado</span>
+            </div>
+
+            <!-- Bloques de Preguntas -->
+            <div id="quiz-container">
+                <!-- Las preguntas se inyectan dinámicamente con JS para mantener la limpieza del HTML -->
+            </div>
+        </section>
+
+        <!-- ================= FASE 3: PANTALLA DE CARGA ================= -->
+        <section id="step-loading" class="hidden w-full max-w-md text-center py-12 space-y-6">
+            <div class="relative w-20 h-20 mx-auto">
+                <!-- Círculo animado de carga -->
+                <div class="absolute inset-0 rounded-full border-4 border-slate-800"></div>
+                <div class="absolute inset-0 rounded-full border-4 border-t-brand-blue border-r-transparent animate-spin"></div>
+            </div>
+            <div class="space-y-2">
+                <h3 class="text-xl font-bold text-white" id="loading-title">Procesando respuestas</h3>
+                <p class="text-sm text-slate-400" id="loading-subtitle">Analizando estructura operativa de tu negocio...</p>
+            </div>
+        </section>
+
+        <!-- ================= FASE 4: LANDING DE VENTA / RESULTADOS ================= -->
+        <section id="step-results" class="hidden w-full space-y-10 py-6">
+            <!-- Score Banner -->
+            <div class="bg-gradient-to-r from-red-500/10 via-amber-500/5 to-transparent border border-red-500/20 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-2 text-center md:text-left">
+                    <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-500/10 text-xs font-semibold text-red-400 uppercase tracking-wider border border-red-500/20">
+                        Diagnóstico Crítico Detectado
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">Análisis de Fugas Técnicas Completado</h2>
+                    <p class="text-slate-400 max-w-lg text-sm">Tu negocio está experimentando cuellos de botella severos debido al uso de procesos manuales e infraestructura de comunicación no automatizada.</p>
+                </div>
+                <div class="text-center bg-slate-900/60 border border-slate-800 p-6 rounded-xl min-w-[180px]">
+                    <span class="block text-xs text-slate-400 font-semibold uppercase tracking-wider mb-1">Índice de Ineficiencia</span>
+                    <span class="text-5xl font-extrabold text-red-400" id="final-score">78%</span>
+                    <span class="block text-[11px] text-red-400/80 font-medium mt-1">Pérdida Crítica de Rendimiento</span>
+                </div>
+            </div>
+
+            <!-- El Puente Persuasivo -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Copy Persuasivo (Izquierda) -->
+                <div class="lg:col-span-7 space-y-6">
+                    <h3 class="text-2xl font-bold text-white">¿Qué significan estos resultados para tu negocio?</h3>
+                    <div class="space-y-4 text-slate-300 font-light text-sm md:text-base">
+                        <p>
+                            Al igual que en las auditorías energéticas tradicionales analizamos las pérdidas en instalaciones, en tu infraestructura tecnológica estás sufriendo <strong class="text-white">"fugas térmicas de capital y tiempo"</strong>. Cada llamada no atendida, cada dato copiado manualmente a tu Excel y cada métrica que no controlas en tiempo real debilita tu capacidad de competir.
+                        </p>
+                        <p>
+                            Contratar más personal administrativo o comerciales tradicionales no solucionará la raíz del problema, solo incrementará tus costes fijos. La única solución escalable es <strong class="text-white">aprender a estructurar la automatización bajo principios de ingeniería de sistemas</strong>.
+                        </p>
+                    </div>
+
+                    <!-- El Infoproducto/Reto -->
+                    <div class="border-t border-slate-800/80 pt-6 space-y-4">
+                        <div class="inline-block px-3 py-1 rounded-full bg-brand-blue/10 border border-brand-blue/20 text-xs font-semibold text-brand-blue">
+                            Programa de Especialización Práctica
+                        </div>
+                        <h4 class="text-xl font-bold text-white">El Reto de Automatización e IA: Crea tu propia Estructura Operativa</h4>
+                        <p class="text-slate-400 text-sm">Un programa intensivo diseñado para consultores, gestores de operaciones e ingenieros que buscan dominar la arquitectura de optimización y aplicarla de inmediato.</p>
+                    </div>
+                </div>
+
+                <!-- Caja de Conversión de Pago / Oferta (Derecha) -->
+                <div class="lg:col-span-5 bg-slate-900/40 border border-slate-800 rounded-2xl p-6 space-y-6 shadow-xl">
+                    <div class="space-y-2">
+                        <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">OFERTA POR TIEMPO LIMITADO</span>
+                        <h4 class="text-lg font-bold text-white">Matrícula Completa al Programa</h4>
+                        <p class="text-xs text-slate-400">Acceso de por vida a todo el material interactivo, plantillas estructuradas de n8n y soporte.</p>
+                    </div>
+
+                    <div class="space-y-2 border-y border-slate-800/60 py-4">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-sm text-slate-400">Precio Regular:</span>
+                            <span class="text-sm text-slate-500 line-through">297€</span>
+                        </div>
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-sm text-white font-medium">Inversión Hoy (Descuento del Test):</span>
+                            <span class="text-3xl font-extrabold text-white">97€</span>
+                        </div>
+                        <span class="block text-right text-[10px] text-emerald-400 font-semibold">*Esta tarifa especial expira al cerrar esta ventana.</span>
+                    </div>
+
+                    <!-- Botón de conversión crucial -->
+                    <div class="space-y-3">
+                        <a href="https://lucvex.com" class="block w-full text-center py-4 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold rounded-xl transition duration-300 shadow-lg shadow-emerald-500/20 transform hover:-translate-y-0.5">
+                            Adquirir Formación y Acceder Ahora
+                        </a>
+                        <p class="text-[10px] text-center text-slate-500">Garantía de reembolso de 14 días. Pago procesado de manera 100% segura.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desglose Modular en Acordeón/Tarjetas Minimalistas -->
+            <div class="space-y-6 pt-6 border-t border-slate-800/80">
+                <h3 class="text-2xl font-bold text-white text-center">Plan de Acción Tecnológico que Construirás</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-slate-900/20 border border-slate-800 p-5 rounded-xl space-y-3">
+                        <div class="h-10 w-10 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-brand-blue">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        </div>
+                        <h4 class="text-base font-bold text-white">1. Recepción Telefónica Inteligente</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Aprende a desplegar agentes de voz con Inteligencia Artificial capaces de agendar citas y realizar filtros operativos de llamadas en tiempo real 24/7 sin recurrir a centralitas analógicas caras.</p>
+                    </div>
+
+                    <div class="bg-slate-900/20 border border-slate-800 p-5 rounded-xl space-y-3">
+                        <div class="h-10 w-10 rounded-lg bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                        </div>
+                        <h4 class="text-base font-bold text-white">2. Autopistas de Datos & CRM</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Conecta las herramientas del día a día (CRM, emails, mensajería, bases de datos) mediante flujos lógicos llanos. Aprenderás a erradicar de raíz la introducción manual de datos repetitivos.</p>
+                    </div>
+
+                    <div class="bg-slate-900/20 border border-slate-800 p-5 rounded-xl space-y-3">
+                        <div class="h-10 w-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                        </div>
+                        <h4 class="text-base font-bold text-white">3. El Centro de Mando</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Estructura un cuadro de mando analítico en tiempo real. Obtén visibilidad integral y precisa de los KPI de producción, pérdidas de rendimiento y control del flujo de costes de personal.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER SIMPLE -->
+    <footer class="border-t border-slate-800/50 py-6 bg-slate-950/40 text-xs text-slate-500">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 Lucvex AI Operations. Todos los derechos reservados.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-slate-300 transition">Aviso Legal</a>
+                <a href="#" class="hover:text-slate-300 transition">Política de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LÓGICA DE CONTROL DEL DIAGNÓSTICO (ESTADOS Y CÁLCULO) -->
+    <script>
+        // Preguntas estratégicas basadas en dolores operativos y en tu stack de LUCVEX
+        const quizQuestions = [
+            {
+                id: 1,
+                pilar: "Fugas de tiempo",
+                question: "¿Cuántas horas a la semana dedicas tú o tu equipo a tareas puramente manuales (copiar datos, redactar emails repetitivos, agendar citas)?",
+                options: [
+                    { text: "Menos de 5 horas semanales.", score: 20 },
+                    { text: "Entre 5 y 15 horas semanales.", score: 50 },
+                    { text: "Más de 15 horas semanales de trabajo repetitivo.", score: 90 }
+                ]
+            },
+            {
+                id: 2,
+                pilar: "Recepción Telefónica",
+                question: "¿Qué ocurre actualmente cuando un cliente potencial te llama por teléfono o te escribe fuera de tu horario comercial?",
+                options: [
+                    { text: "Se pierde la oportunidad o llamada hasta el siguiente día hábil.", score: 85 },
+                    { text: "Atiendo yo mismo a cualquier hora, sacrificando mi descanso y conciliación.", score: 60 },
+                    { text: "Tengo un sistema o personal encargado que atiende las 24 horas.", score: 20 }
+                ]
+            },
+            {
+                id: 3,
+                pilar: "Integración CRM",
+                question: "¿Cómo fluye la información operativa entre tus sistemas (CRM, Email, Facturación, WhatsApp)?",
+                options: [
+                    { text: "Todo está integrado automáticamente y fluye limpio sin errores.", score: 15 },
+                    { text: "Copiamos y pegamos datos de un sistema a otro de manera manual.", score: 70 },
+                    { text: "No usamos CRM, todo se gestiona con hojas de cálculo o cuadernos sueltos.", score: 95 }
+                ]
+            },
+            {
+                id: 4,
+                pilar: "Control Operativo",
+                question: "Si quisieras ver hoy el rendimiento real, márgenes y costes de tu operación...",
+                options: [
+                    { text: "Tengo un cuadro de mando unificado que me lo muestra en tiempo real.", score: 15 },
+                    { text: "Tardaría días en recopilar y procesar la información de forma manual.", score: 75 },
+                    { text: "No tengo visibilidad directa de las métricas exactas en mi día a día.", score: 90 }
+                ]
+            },
+            {
+                id: 5,
+                pilar: "Urgencia",
+                question: "¿Qué nivel de urgencia tienes para implementar automatización y optimizar la infraestructura de tu negocio?",
+                options: [
+                    { text: "Alta. Quiero implementar soluciones este mismo mes.", score: 100 },
+                    { text: "Media. Estoy evaluando soluciones para los próximos 60 días.", score: 50 },
+                    { text: "Baja. Solo estoy buscando investigar alternativas.", score: 20 }
+                ]
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let userScores = [];
+
+        function startQuiz() {
+            document.getElementById('step-landing').classList.add('hidden');
+            document.getElementById('step-quiz').classList.remove('hidden');
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            const container = document.getElementById('quiz-container');
+            const currentQuestion = quizQuestions[currentQuestionIndex];
+            
+            // Actualizar interfaz e indicadores de progreso
+            const progress = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
+            document.getElementById('progress-bar').style.width = `${progress}%`;
+            document.getElementById('progress-percentage').innerText = `${Math.round(progress)}% Completado`;
+            document.getElementById('question-counter').innerText = `Pregunta ${currentQuestionIndex + 1} de ${quizQuestions.length}`;
+
+            // Inyectar contenido de la pregunta
+            container.innerHTML = `
+                <div class="space-y-6">
+                    <div class="space-y-1.5">
+                        <span class="text-[10px] font-bold tracking-wider text-brand-blue uppercase bg-brand-blue/10 px-2.5 py-1 rounded-full border border-brand-blue/15">${currentQuestion.pilar}</span>
+                        <h2 class="text-lg md:text-xl font-bold text-white leading-snug">${currentQuestion.question}</h2>
+                    </div>
+                    <div class="space-y-3 pt-2">
+                        ${currentQuestion.options.map((option, idx) => `
+                            <button onclick="handleAnswer(${option.score})" class="w-full text-left p-4 rounded-xl border border-slate-800 bg-slate-900/20 hover:bg-slate-800/50 hover:border-brand-blue/60 transition duration-200 group flex items-start gap-3">
+                                <span class="h-5 w-5 rounded-full border border-slate-700 bg-slate-950 flex items-center justify-center text-[10px] font-bold text-slate-400 group-hover:border-brand-blue group-hover:text-white shrink-0 mt-0.5">
+                                    ${String.fromCharCode(65 + idx)}
+                                </span>
+                                <span class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">${option.text}</span>
+                            </button>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function handleAnswer(score) {
+            userScores.push(score);
+            
+            if (currentQuestionIndex < quizQuestions.length - 1) {
+                currentQuestionIndex++;
+                renderQuestion();
+            } else {
+                showLoading();
+            }
+        }
+
+        function showLoading() {
+            document.getElementById('step-quiz').classList.add('hidden');
+            document.getElementById('step-loading').classList.remove('hidden');
+
+            const loadingPhrases = [
+                { title: "Calculando fugas operativas...", subtitle: "Analizando ineficiencias críticas de tiempo y costes." },
+                { title: "Verificando canales de atención...", subtitle: "Calculando la tasa de abandono telefónico fuera de horario." },
+                { title: "Estructurando hoja de ruta...", subtitle: "Diseñando tu plan de optimización con IA modular de LUCVEX." }
+            ];
+
+            let phraseIdx = 0;
+            const phraseInterval = setInterval(() => {
+                if (phraseIdx < loadingPhrases.length) {
+                    document.getElementById('loading-title').innerText = loadingPhrases[phraseIdx].title;
+                    document.getElementById('loading-subtitle').innerText = loadingPhrases[phraseIdx].subtitle;
+                    phraseIdx++;
+                }
+            }, 1000);
+
+            setTimeout(() => {
+                clearInterval(phraseInterval);
+                showResults();
+            }, 3500);
+        }
+
+        function showResults() {
+            document.getElementById('step-loading').classList.add('hidden');
+            document.getElementById('step-results').classList.remove('hidden');
+
+            // Calcular el promedio ponderado de ineficiencia
+            const totalScore = userScores.reduce((acc, curr) => acc + curr, 0);
+            const averageScore = Math.round(totalScore / userScores.length);
+            
+            // Inyectar el score final calculado de forma dinámica
+            document.getElementById('final-score').innerText = `${averageScore}%`;
+        }
+    </script>
+</body>
+</html>
