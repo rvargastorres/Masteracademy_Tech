@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LUCVEX AI Operations - Diagnóstico de Eficiencia</title>
+    <title>LUCVEX Academy - Test de Aptitud Profesional</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,10 +19,11 @@
                     },
                     colors: {
                         brand: {
-                            blue: '#2563eb', // El azul brillante de tus CTAs
-                            dark: '#0b0f19', // Tu fondo oscuro de marca
-                            slate: '#0f172a',
-                            green: '#10b981'
+                            blue: '#2563eb',     // Azul corporativo LUCVEX
+                            blueDark: '#1d4ed8', 
+                            emerald: '#10b981',  // Verde de éxito y métricas
+                            darkBg: '#0b0f19',   // Fondo profundo premium
+                            cardBg: '#0f172a',   // Color tarjeta slate
                         }
                     }
                 }
@@ -40,206 +41,333 @@
             background: #334155;
             border-radius: 3px;
         }
+        .animate-pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
     </style>
 </head>
-<body class="h-full font-sans flex flex-col justify-between">
+<body class="h-full font-sans flex flex-col justify-between overflow-x-hidden custom-scrollbar">
 
-    <!-- HEADER MINIMALISTA (Estilo Lucvex) -->
-    <header class="border-b border-slate-800/60 bg-[#0b0f19]/80 backdrop-blur-md sticky top-0 z-50 transition-all duration-300">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-2">
-                <span class="text-xl font-extrabold tracking-tight text-white">LUCVEX</span>
-                <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-brand-blue/10 text-brand-blue border border-brand-blue/20">AI Operations</span>
+    <!-- CABECERA PREMIUM MINIMALISTA -->
+    <header class="border-b border-slate-800/80 bg-[#0b0f19]/90 backdrop-blur-md sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2.5">
+                <span class="text-xl font-black tracking-tight text-white">LUCVEX</span>
+                <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-brand-blue/10 text-brand-blue border border-brand-blue/20 tracking-wider uppercase">ACADEMY</span>
             </div>
-            <div class="text-xs text-slate-400 font-medium bg-slate-800/50 px-3 py-1.5 rounded-full border border-slate-700/50 flex items-center gap-1.5">
-                <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                Soporte Académico Activo
+            <div class="text-xs text-slate-400 font-medium bg-slate-900/60 px-3.5 py-1.5 rounded-full border border-slate-800 flex items-center gap-2">
+                <span class="h-2 w-2 rounded-full bg-brand-emerald animate-pulse"></span>
+                Certificación Profesional Activa
             </div>
         </div>
     </header>
 
-    <!-- CONTENEDOR PRINCIPAL MULTI-ESTADO -->
-    <main class="flex-grow flex items-center justify-center px-4 py-8 max-w-4xl mx-auto w-full">
-        
-        <!-- ================= FASE 1: LANDING DE ENTRADA ================= -->
-        <section id="step-landing" class="w-full text-center space-y-8 py-6">
+    <!-- CONTENEDOR DE ESTADOS DEL EMBUDO -->
+    <main class="flex-grow flex items-center justify-center px-4 py-8 md:py-16 max-w-5xl mx-auto w-full">
+
+        <!-- ================= ESTADO 1: LANDING DE ENTRADA ================= -->
+        <section id="step-landing" class="w-full text-center space-y-8 max-w-3xl py-6 animate-fade-in">
             <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-blue/10 border border-brand-blue/20 text-xs font-semibold text-brand-blue uppercase tracking-wider">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                Diagnóstico de Infraestructura Operativa
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                Evaluación de Aptitud Analítica
             </div>
             
-            <div class="space-y-4 max-w-2xl mx-auto">
-                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
-                    Transforma la operación de tu negocio con <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-400">Infraestructura IA</span>.
+            <div class="space-y-4">
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                    Domina el arte de auditar y optimizar <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-emerald-400">procesos con IA</span>.
                 </h1>
-                <p class="text-lg text-slate-400 leading-relaxed font-light">
-                    Mide tus fugas de tiempo, ineficiencias en la recepción de llamadas y costes operativos en menos de 3 minutos. Diseñaremos tu hoja de ruta personalizada de optimización tecnológica.
+                <p class="text-base md:text-lg text-slate-400 leading-relaxed font-light max-w-2xl mx-auto">
+                    Las empresas se hunden en tareas administrativas manuales y repetitivas. Descubre si tienes el perfil lógico y cognitivo para convertirte en un <strong class="text-white font-semibold">Auditor de Procesos Certificado</strong> y cobrar por resolver este caos.
                 </p>
             </div>
 
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-                <button onclick="startQuiz()" class="w-full sm:w-auto px-8 py-4 bg-brand-blue hover:bg-blue-700 text-white font-bold rounded-xl transition duration-300 shadow-lg shadow-brand-blue/20 flex items-center justify-center gap-2 group transform hover:-translate-y-0.5">
-                    Iniciar Test de Diagnóstico
-                    <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 max-w-md mx-auto">
+                <button onclick="startQuiz()" class="w-full px-8 py-4.5 bg-brand-blue hover:bg-brand-blueDark text-white font-bold rounded-xl transition duration-300 shadow-lg shadow-brand-blue/20 flex items-center justify-center gap-2 group transform hover:-translate-y-0.5">
+                    Iniciar Test de Aptitud y Acceso
+                    <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                 </button>
             </div>
 
             <!-- Beneficios rápidos -->
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 pt-12 text-left max-w-3xl mx-auto border-t border-slate-800/50">
-                <div class="p-3">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-12 text-left max-w-3xl mx-auto border-t border-slate-800/60">
+                <div class="p-4 bg-slate-900/30 rounded-xl border border-slate-800/40">
                     <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Tiempo Estimado</p>
                     <p class="text-sm font-semibold text-slate-200 mt-1">~3 Minutos de análisis</p>
                 </div>
-                <div class="p-3">
-                    <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Enfoque de Negocio</p>
-                    <p class="text-sm font-semibold text-slate-200 mt-1">Automatización y Costes</p>
+                <div class="p-4 bg-slate-900/30 rounded-xl border border-slate-800/40">
+                    <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Metodología Sutil</p>
+                    <p class="text-sm font-semibold text-slate-200 mt-1">Análisis por escenarios reales</p>
                 </div>
-                <div class="p-3 col-span-2 md:col-span-1">
-                    <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Entregable Técnico</p>
-                    <p class="text-sm font-semibold text-slate-200 mt-1">Hoja de ruta personalizada</p>
+                <div class="p-4 bg-slate-900/30 rounded-xl border border-slate-800/40">
+                    <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Entregable</p>
+                    <p class="text-sm font-semibold text-slate-200 mt-1">Gráfica de Brecha Operativa</p>
                 </div>
             </div>
         </section>
 
-        <!-- ================= FASE 2: CUESTIONARIO INTERACTIVO ================= -->
-        <section id="step-quiz" class="hidden w-full max-w-xl bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 md:p-8 shadow-xl relative overflow-hidden">
+
+        <!-- ================= ESTADO 2: CUESTIONARIO INTERACTIVO ================= -->
+        <section id="step-quiz" class="hidden w-full max-w-2xl bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 md:p-8 shadow-2xl relative overflow-hidden">
             <!-- Barra de Progreso Superior -->
-            <div class="absolute top-0 left-0 right-0 h-1 bg-slate-800">
-                <div id="progress-bar" class="h-full bg-brand-blue transition-all duration-300" style="width: 20%;"></div>
+            <div class="absolute top-0 left-0 right-0 h-1.5 bg-slate-800">
+                <div id="progress-bar" class="h-full bg-brand-blue transition-all duration-300" style="width: 0%;"></div>
             </div>
             
-            <div class="flex justify-between items-center mb-6 text-xs text-slate-400 font-medium">
-                <span class="bg-slate-800/80 px-2.5 py-1 rounded-full border border-slate-700/50" id="question-counter">Pregunta 1 de 5</span>
-                <span class="text-brand-blue" id="progress-percentage">20% Completado</span>
+            <div class="flex justify-between items-center mb-8 text-xs text-slate-400 font-medium">
+                <span class="bg-slate-800/80 px-3 py-1.5 rounded-full border border-slate-700/50 flex items-center gap-1.5" id="question-category">
+                    <!-- Categoría dinámica -->
+                </span>
+                <span class="text-brand-blue font-bold" id="question-counter">Pregunta 1 de 15</span>
             </div>
 
-            <!-- Bloques de Preguntas -->
-            <div id="quiz-container">
-                <!-- Las preguntas se inyectan dinámicamente con JS para mantener la limpieza del HTML -->
+            <!-- Contenedor dinámico de pregunta -->
+            <div id="quiz-container" class="min-h-[280px]">
+                <!-- Se inyecta dinámicamente con JS -->
             </div>
         </section>
 
-        <!-- ================= FASE 3: PANTALLA DE CARGA ================= -->
-        <section id="step-loading" class="hidden w-full max-w-md text-center py-12 space-y-6">
-            <div class="relative w-20 h-20 mx-auto">
-                <!-- Círculo animado de carga -->
-                <div class="absolute inset-0 rounded-full border-4 border-slate-800"></div>
+
+        <!-- ================= ESTADO 3: PANTALLA DE CARGA / PROCESAMIENTO ================= -->
+        <section id="step-loading" class="hidden w-full max-w-md text-center py-12 space-y-8">
+            <div class="relative w-24 h-24 mx-auto">
+                <div class="absolute inset-0 rounded-full border-4 border-slate-850"></div>
                 <div class="absolute inset-0 rounded-full border-4 border-t-brand-blue border-r-transparent animate-spin"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <svg class="w-8 h-8 text-brand-blue animate-pulse-slow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                </div>
             </div>
-            <div class="space-y-2">
-                <h3 class="text-xl font-bold text-white" id="loading-title">Procesando respuestas</h3>
-                <p class="text-sm text-slate-400" id="loading-subtitle">Analizando estructura operativa de tu negocio...</p>
+            <div class="space-y-3">
+                <h3 class="text-xl font-bold text-white tracking-tight" id="loading-title">Procesando respuestas</h3>
+                <p class="text-sm text-slate-400" id="loading-subtitle font-light">Analizando patrones cognitivos y madurez operativa...</p>
             </div>
         </section>
 
-        <!-- ================= FASE 4: LANDING DE VENTA / RESULTADOS ================= -->
-        <section id="step-results" class="hidden w-full space-y-10 py-6">
-            <!-- Score Banner -->
-            <div class="bg-gradient-to-r from-red-500/10 via-amber-500/5 to-transparent border border-red-500/20 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
-                <div class="space-y-2 text-center md:text-left">
-                    <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-500/10 text-xs font-semibold text-red-400 uppercase tracking-wider border border-red-500/20">
-                        Diagnóstico Crítico Detectado
+
+        <!-- ================= ESTADO 4: CUADRO DE MANDO DE RESULTADOS (VENTA) ================= -->
+        <section id="step-results" class="hidden w-full space-y-12 py-4 animate-fade-in">
+            
+            <!-- Banner principal de resultados -->
+            <div class="bg-gradient-to-r from-slate-900 via-brand-darkBg to-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-xl">
+                <div class="space-y-3 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-emerald/10 text-xs font-bold text-brand-emerald uppercase tracking-wider border border-brand-emerald/20">
+                        Diagnóstico Completado
                     </div>
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">Análisis de Fugas Técnicas Completado</h2>
-                    <p class="text-slate-400 max-w-lg text-sm">Tu negocio está experimentando cuellos de botella severos debido al uso de procesos manuales e infraestructura de comunicación no automatizada.</p>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight">Tu Perfil de Aptitud Operativa</h2>
+                    <p class="text-slate-400 max-w-xl text-sm leading-relaxed font-light">
+                        El sistema ha analizado tus respuestas bajo los estándares metodológicos de <strong class="text-white">LUCVEX AI Operations</strong>. A continuación, se detalla tu brecha actual frente al perfil ideal de salida.
+                    </p>
                 </div>
-                <div class="text-center bg-slate-900/60 border border-slate-800 p-6 rounded-xl min-w-[180px]">
-                    <span class="block text-xs text-slate-400 font-semibold uppercase tracking-wider mb-1">Índice de Ineficiencia</span>
-                    <span class="text-5xl font-extrabold text-red-400" id="final-score">78%</span>
-                    <span class="block text-[11px] text-red-400/80 font-medium mt-1">Pérdida Crítica de Rendimiento</span>
-                </div>
-            </div>
-
-            <!-- El Puente Persuasivo -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                <!-- Copy Persuasivo (Izquierda) -->
-                <div class="lg:col-span-7 space-y-6">
-                    <h3 class="text-2xl font-bold text-white">¿Qué significan estos resultados para tu negocio?</h3>
-                    <div class="space-y-4 text-slate-300 font-light text-sm md:text-base">
-                        <p>
-                            Al igual que en las auditorías energéticas tradicionales analizamos las pérdidas en instalaciones, en tu infraestructura tecnológica estás sufriendo <strong class="text-white">"fugas térmicas de capital y tiempo"</strong>. Cada llamada no atendida, cada dato copiado manualmente a tu Excel y cada métrica que no controlas en tiempo real debilita tu capacidad de competir.
-                        </p>
-                        <p>
-                            Contratar más personal administrativo o comerciales tradicionales no solucionará la raíz del problema, solo incrementará tus costes fijos. La única solución escalable es <strong class="text-white">aprender a estructurar la automatización bajo principios de ingeniería de sistemas</strong>.
-                        </p>
-                    </div>
-
-                    <!-- El Infoproducto/Reto -->
-                    <div class="border-t border-slate-800/80 pt-6 space-y-4">
-                        <div class="inline-block px-3 py-1 rounded-full bg-brand-blue/10 border border-brand-blue/20 text-xs font-semibold text-brand-blue">
-                            Programa de Especialización Práctica
-                        </div>
-                        <h4 class="text-xl font-bold text-white">El Reto de Automatización e IA: Crea tu propia Estructura Operativa</h4>
-                        <p class="text-slate-400 text-sm">Un programa intensivo diseñado para consultores, gestores de operaciones e ingenieros que buscan dominar la arquitectura de optimización y aplicarla de inmediato.</p>
-                    </div>
-                </div>
-
-                <!-- Caja de Conversión de Pago / Oferta (Derecha) -->
-                <div class="lg:col-span-5 bg-slate-900/40 border border-slate-800 rounded-2xl p-6 space-y-6 shadow-xl">
-                    <div class="space-y-2">
-                        <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">OFERTA POR TIEMPO LIMITADO</span>
-                        <h4 class="text-lg font-bold text-white">Matrícula Completa al Programa</h4>
-                        <p class="text-xs text-slate-400">Acceso de por vida a todo el material interactivo, plantillas estructuradas de n8n y soporte.</p>
-                    </div>
-
-                    <div class="space-y-2 border-y border-slate-800/60 py-4">
-                        <div class="flex justify-between items-baseline">
-                            <span class="text-sm text-slate-400">Precio Regular:</span>
-                            <span class="text-sm text-slate-500 line-through">297€</span>
-                        </div>
-                        <div class="flex justify-between items-baseline">
-                            <span class="text-sm text-white font-medium">Inversión Hoy (Descuento del Test):</span>
-                            <span class="text-3xl font-extrabold text-white">97€</span>
-                        </div>
-                        <span class="block text-right text-[10px] text-emerald-400 font-semibold">*Esta tarifa especial expira al cerrar esta ventana.</span>
-                    </div>
-
-                    <!-- Botón de conversión crucial -->
-                    <div class="space-y-3">
-                        <a href="https://lucvex.com" class="block w-full text-center py-4 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold rounded-xl transition duration-300 shadow-lg shadow-emerald-500/20 transform hover:-translate-y-0.5">
-                            Adquirir Formación y Acceder Ahora
-                        </a>
-                        <p class="text-[10px] text-center text-slate-500">Garantía de reembolso de 14 días. Pago procesado de manera 100% segura.</p>
-                    </div>
+                <!-- Puntuación General -->
+                <div class="text-center bg-slate-900/80 border border-slate-800 p-6 rounded-2xl min-w-[220px] shadow-inner">
+                    <span class="block text-xs text-slate-500 font-bold uppercase tracking-wider mb-1">Índice de Madurez de Entrada</span>
+                    <span class="text-5xl font-black text-white" id="total-score-display">00</span><span class="text-slate-500 text-lg"> / 45</span>
+                    <span class="block text-[11px] font-bold mt-2 px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700/50" id="badge-classification">Calculando...</span>
                 </div>
             </div>
 
-            <!-- Desglose Modular en Acordeón/Tarjetas Minimalistas -->
+            <!-- Gráfico Comparativo de Brecha de Aptitud (Gap Técnico) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                
+                <!-- Visualizador del Gap (Izquierda) -->
+                <div class="lg:col-span-6 bg-slate-900/30 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between space-y-6">
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-1">Comparativa de Perfiles</h3>
+                        <p class="text-xs text-slate-500">Mapeo del estado de entrada vs. el perfil de salida certificado.</p>
+                    </div>
+
+                    <!-- Gráfico de barras de dimensiones -->
+                    <div class="space-y-5">
+                        <!-- Perfil Económico -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs">
+                                <span class="font-bold text-slate-300">Perfil de Gestión de Recursos (Económico)</span>
+                                <span class="text-slate-400 font-medium" id="economic-score-text">0 / 15</span>
+                            </div>
+                            <div class="h-2.5 w-full bg-slate-850 rounded-full overflow-hidden relative">
+                                <div class="h-full bg-brand-blue rounded-full transition-all duration-1000" id="bar-economic-user" style="width: 0%;"></div>
+                                <div class="absolute right-0 top-0 h-full w-0.5 bg-brand-emerald" title="Perfil Ideal de Salida"></div>
+                            </div>
+                        </div>
+
+                        <!-- Perfil Cognitivo -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs">
+                                <span class="font-bold text-slate-300">Lógica e Infraestructura Técnica (Cognitivo)</span>
+                                <span class="text-slate-400 font-medium" id="cognitive-score-text">0 / 15</span>
+                            </div>
+                            <div class="h-2.5 w-full bg-slate-850 rounded-full overflow-hidden relative">
+                                <div class="h-full bg-brand-blue rounded-full transition-all duration-1000" id="bar-cognitive-user" style="width: 0%;"></div>
+                                <div class="absolute right-0 top-0 h-full w-0.5 bg-brand-emerald" title="Perfil Ideal de Salida"></div>
+                            </div>
+                        </div>
+
+                        <!-- Perfil Psicológico -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs">
+                                <span class="font-bold text-slate-300">Resiliencia y Pensamiento Analítico (Psicológico)</span>
+                                <span class="text-slate-400 font-medium" id="psychology-score-text">0 / 15</span>
+                            </div>
+                            <div class="h-2.5 w-full bg-slate-850 rounded-full overflow-hidden relative">
+                                <div class="h-full bg-brand-blue rounded-full transition-all duration-1000" id="bar-psychology-user" style="width: 0%;"></div>
+                                <div class="absolute right-0 top-0 h-full w-0.5 bg-brand-emerald" title="Perfil Ideal de Salida"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leyendas explicativas -->
+                    <div class="flex gap-4 pt-4 border-t border-slate-800/65 text-[11px] text-slate-400">
+                        <div class="flex items-center gap-1.5">
+                            <span class="h-2.5 w-2.5 rounded bg-brand-blue"></span>
+                            Tu Estado Actual
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="h-2.5 w-0.5 bg-brand-emerald"></span>
+                            Perfil Ideal de Salida (Auditor Certificado)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Análisis de la Brecha / Copy Persuasivo (Derecha) -->
+                <div class="lg:col-span-6 bg-slate-900/30 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between space-y-6">
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-2">Interpretación del Diagnóstico</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed font-light" id="gap-interpretation-text">
+                            <!-- El texto dinámico se inyectará aquí -->
+                        </p>
+                    </div>
+
+                    <div class="p-4 bg-slate-900/60 border border-slate-800 rounded-xl space-y-1">
+                        <p class="text-xs text-slate-500 font-bold uppercase tracking-wider">El Océano Azul de la Auditoría</p>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Las empresas están dispuestas a pagar altas sumas por erradicar tareas repetitivas porque cada hora de un administrativo realizando copiado manual representa pérdidas directas de rendimiento de personal.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CALCULADORA DE RETORNO DE INVERSIÓN (ROI) INTERACTIVA -->
+            <div class="bg-slate-900/40 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-6 shadow-xl">
+                <div class="space-y-1.5">
+                    <div class="inline-block px-2.5 py-0.5 rounded-full bg-brand-blue/10 border border-brand-blue/20 text-xs font-bold text-brand-blue uppercase tracking-wider">
+                        Estrategia de Monetización
+                    </div>
+                    <h3 class="text-2xl font-black text-white tracking-tight">Simulador de Ingresos del Auditor Certificado</h3>
+                    <p class="text-slate-400 text-sm font-light">Calcula tus ingresos mensuales estimados como Consultor de Optimización de Procesos Administrativos basándote en tarifas realistas del mercado High-Ticket.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                    <!-- Controles -->
+                    <div class="space-y-6">
+                        <!-- Control 1: Auditorías al mes -->
+                        <div class="space-y-3">
+                            <div class="flex justify-between text-sm font-semibold">
+                                <span class="text-slate-300">Auditorías / Optimizaciones al mes:</span>
+                                <span class="text-brand-blue" id="slider-projects-val">2 Proyectos</span>
+                            </div>
+                            <input id="slider-projects" type="range" min="1" max="8" value="2" class="w-full h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-brand-blue">
+                            <span class="block text-[11px] text-slate-500">Número de clientes que optimizas mensualmente (ej. automatización CRM o Recepción Inteligente).</span>
+                        </div>
+
+                        <!-- Control 2: Precio por auditoría -->
+                        <div class="space-y-3">
+                            <div class="flex justify-between text-sm font-semibold">
+                                <span class="text-slate-300">Tarifa media por proyecto (High-Ticket):</span>
+                                <span class="text-brand-emerald" id="slider-price-val">2.500 €</span>
+                            </div>
+                            <input id="slider-price" type="range" min="1000" max="6000" step="500" value="2500" class="w-full h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-brand-emerald">
+                            <span class="block text-[11px] text-slate-500">Lo que cobra un Auditor Certificado de LUCVEX por levantar e integrar una infraestructura completa.</span>
+                        </div>
+                    </div>
+
+                    <!-- Output visual de ingresos -->
+                    <div class="bg-slate-900/80 border border-slate-800 p-6 rounded-xl flex flex-col justify-center items-center text-center shadow-inner relative overflow-hidden">
+                        <div class="absolute -top-12 -right-12 h-32 w-32 bg-brand-emerald/5 rounded-full filter blur-xl"></div>
+                        <span class="text-xs text-slate-500 uppercase tracking-wider font-bold mb-1">Ingresos Mensuales Estimados</span>
+                        <span class="text-4xl md:text-5xl font-black text-brand-emerald" id="calc-result-display">5.000 €</span>
+                        <span class="text-xs text-slate-400 mt-2 font-light max-w-xs">Equivalente a recuperar el coste de tu inversión académica en tu primer mes activo.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROGRAMA ACADÉMICO / PILARES TÉCNICOS -->
             <div class="space-y-6 pt-6 border-t border-slate-800/80">
-                <h3 class="text-2xl font-bold text-white text-center">Plan de Acción Tecnológico que Construirás</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="bg-slate-900/20 border border-slate-800 p-5 rounded-xl space-y-3">
+                <h3 class="text-2xl font-extrabold text-white text-center tracking-tight">Estructura Académica que Construirás en la Certificación</h3>
+                <p class="text-slate-400 text-sm max-w-xl mx-auto text-center font-light leading-relaxed">
+                    Un programa intensivo diseñado para llevarte de tu nivel de entrada actual al dominio absoluto de la arquitectura de sistemas empresariales.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+                    <!-- Bloque 1 -->
+                    <div class="bg-slate-900/25 border border-slate-800/85 p-6 rounded-xl space-y-4">
                         <div class="h-10 w-10 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-brand-blue">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
                         </div>
-                        <h4 class="text-base font-bold text-white">1. Recepción Telefónica Inteligente</h4>
-                        <p class="text-xs text-slate-400 leading-relaxed">Aprende a desplegar agentes de voz con Inteligencia Artificial capaces de agendar citas y realizar filtros operativos de llamadas en tiempo real 24/7 sin recurrir a centralitas analógicas caras.</p>
+                        <h4 class="text-base font-bold text-white">1. Metodología de Auditoría de Fugas</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Aprende a analizar las ineficiencias de procesos, calcular pérdidas de tiempo de personal y estructurar la propuesta económica perfecta que las empresas no puedan rechazar.</p>
                     </div>
 
-                    <div class="bg-slate-900/20 border border-slate-800 p-5 rounded-xl space-y-3">
+                    <!-- Bloque 2 -->
+                    <div class="bg-slate-900/25 border border-slate-800/85 p-6 rounded-xl space-y-4">
                         <div class="h-10 w-10 rounded-lg bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
                         </div>
-                        <h4 class="text-base font-bold text-white">2. Autopistas de Datos & CRM</h4>
-                        <p class="text-xs text-slate-400 leading-relaxed">Conecta las herramientas del día a día (CRM, emails, mensajería, bases de datos) mediante flujos lógicos llanos. Aprenderás a erradicar de raíz la introducción manual de datos repetitivos.</p>
+                        <h4 class="text-base font-bold text-white">2. Arquitectura de Integración Técnica</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Despliega de manera práctica automatizaciones unificando CRMs, mensajería instantánea y agentes de voz inteligentes automatizados sin necesidad de escribir código complejo.</p>
                     </div>
 
-                    <div class="bg-slate-900/20 border border-slate-800 p-5 rounded-xl space-y-3">
-                        <div class="h-10 w-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                    <!-- Bloque 3 -->
+                    <div class="bg-slate-900/25 border border-slate-800/85 p-6 rounded-xl space-y-4">
+                        <div class="h-10 w-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-brand-emerald">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                         </div>
-                        <h4 class="text-base font-bold text-white">3. El Centro de Mando</h4>
-                        <p class="text-xs text-slate-400 leading-relaxed">Estructura un cuadro de mando analítico en tiempo real. Obtén visibilidad integral y precisa de los KPI de producción, pérdidas de rendimiento y control del flujo de costes de personal.</p>
+                        <h4 class="text-base font-bold text-white">3. El Arte de la Venta del Servicio</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Aprende las estrategias de posicionamiento profesional para ofrecer servicios High-Ticket y captar tus primeros clientes utilizando el respaldo de marca de la academia.</p>
                     </div>
                 </div>
             </div>
+
+            <!-- CAJA DE OFERTA DE ADMISIÓN / CHECKOUT -->
+            <div class="max-w-xl mx-auto bg-slate-900/50 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-6 text-center shadow-xl">
+                <div class="space-y-2">
+                    <span class="text-xs font-bold text-brand-emerald bg-brand-emerald/10 px-3.5 py-1.5 rounded-full border border-brand-emerald/20">PROGRAMA HIGH-TICKET SELECCIONADO</span>
+                    <h3 class="text-2xl font-black text-white tracking-tight">Certificación Profesional en Ingeniería de Procesos</h3>
+                    <p class="text-xs text-slate-400 font-light max-w-sm mx-auto">Admisión restringida a perfiles validados mediante este diagnóstico. Formación premium con mentoría directa de Randall Vargas.</p>
+                </div>
+
+                <div class="py-4 border-y border-slate-850 space-y-3">
+                    <div class="flex justify-between items-center text-sm px-2">
+                        <span class="text-slate-400 font-medium">Formato:</span>
+                        <span class="text-white font-bold">100% Práctico e interactivo</span>
+                    </div>
+                    <div class="flex justify-between items-center text-sm px-2">
+                        <span class="text-slate-400 font-medium">Duración de la especialización:</span>
+                        <span class="text-white font-bold">8 Semanas</span>
+                    </div>
+                    <div class="flex justify-between items-center text-sm px-2">
+                        <span class="text-slate-400 font-medium">Inversión recomendada:</span>
+                        <span class="text-brand-emerald font-black text-lg">Inversión Profesional High-Ticket</span>
+                    </div>
+                </div>
+
+                <div class="space-y-3">
+                    <a href="https://lucvex.com" class="block w-full text-center py-4 bg-brand-blue hover:bg-brand-blueDark text-white font-extrabold rounded-xl transition duration-300 shadow-lg shadow-brand-blue/20 transform hover:-translate-y-0.5">
+                        Agendar Entrevista de Admisión
+                    </a>
+                    <p class="text-[10px] text-slate-500 font-medium">*La admisión final se decidirá analizando el detalle de tu diagnóstico técnico y tu compromiso profesional.</p>
+                </div>
+            </div>
+
         </section>
 
     </main>
 
     <!-- FOOTER SIMPLE -->
-    <footer class="border-t border-slate-800/50 py-6 bg-slate-950/40 text-xs text-slate-500">
-        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <footer class="border-t border-slate-850 py-6 bg-slate-950/40 text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p>&copy; 2026 Lucvex AI Operations. Todos los derechos reservados.</p>
             <div class="flex space-x-6">
                 <a href="#" class="hover:text-slate-300 transition">Aviso Legal</a>
@@ -248,64 +376,182 @@
         </div>
     </footer>
 
-    <!-- LÓGICA DE CONTROL DEL DIAGNÓSTICO (ESTADOS Y CÁLCULO) -->
+    <!-- LÓGICA DE CONTROL DEL EMBUDO INTERACTIVO -->
     <script>
-        // Preguntas estratégicas basadas en dolores operativos y en tu stack de LUCVEX
+        // 15 PREGUNTAS SUTILES DE APRECIACIÓN INDIRECTA
         const quizQuestions = [
+            // DIMENSIÓN 1: PERFIL ECONÓMICO Y CAPACIDAD DE INVERSIÓN
             {
                 id: 1,
-                pilar: "Fugas de tiempo",
-                question: "¿Cuántas horas a la semana dedicas tú o tu equipo a tareas puramente manuales (copiar datos, redactar emails repetitivos, agendar citas)?",
+                dim: "Económica",
+                category: "Gestión de Recursos",
+                question: "Si mañana tuvieras que realizar un viaje de trabajo crucial a 400 km de distancia, ¿cuál sería tu elección de transporte?",
                 options: [
-                    { text: "Menos de 5 horas semanales.", score: 20 },
-                    { text: "Entre 5 y 15 horas semanales.", score: 50 },
-                    { text: "Más de 15 horas semanales de trabajo repetitivo.", score: 90 }
+                    { text: "Autobús o tren de línea regular: priorizo el menor gasto posible aunque requiera adaptarme a sus horarios.", score: 1 },
+                    { text: "Mi coche particular: controlo mis tiempos y viajo cómodo, asumiendo el gasto de gasolina y peajes.", score: 2 },
+                    { text: "Tren de alta velocidad (AVE) en clase preferente o avión: pago lo que haga falta con tal de llegar descansado, con conexión Wi-Fi para trabajar y en la mitad de tiempo.", score: 3 }
                 ]
             },
             {
                 id: 2,
-                pilar: "Recepción Telefónica",
-                question: "¿Qué ocurre actualmente cuando un cliente potencial te llama por teléfono o te escribe fuera de tu horario comercial?",
+                dim: "Económica",
+                category: "Coste de Oportunidad",
+                question: "Cuando necesitas resolver un problema técnico menor en tu casa o coche (como una cerradura atascada o un ruido extraño), ¿cómo actúas?",
                 options: [
-                    { text: "Se pierde la oportunidad o llamada hasta el siguiente día hábil.", score: 85 },
-                    { text: "Atiendo yo mismo a cualquier hora, sacrificando mi descanso y conciliación.", score: 60 },
-                    { text: "Tengo un sistema o personal encargado que atiende las 24 horas.", score: 20 }
+                    { text: "Busco tutoriales en YouTube durante horas e intento arreglarlo yo mismo con lo que tengo a mano para ahorrarme el técnico.", score: 1 },
+                    { text: "Le pregunto a un amigo que sepa del tema o compro la herramienta exacta para intentar solucionarlo el fin de semana.", score: 2 },
+                    { text: "Llamo directamente al mejor profesional disponible en mi zona; mi tiempo vale más que el coste de su tarifa.", score: 3 }
                 ]
             },
             {
                 id: 3,
-                pilar: "Integración CRM",
-                question: "¿Cómo fluye la información operativa entre tus sistemas (CRM, Email, Facturación, WhatsApp)?",
+                dim: "Económica",
+                category: "Infraestructura",
+                question: "Echa un vistazo al espacio donde trabajas o estudias ahora mismo. Si tuvieras que vender todo tu equipo informático actual en el mercado de segunda mano, ¿por cuánto crees que se vendería?",
                 options: [
-                    { text: "Todo está integrado automáticamente y fluye limpio sin errores.", score: 15 },
-                    { text: "Copiamos y pegamos datos de un sistema a otro de manera manual.", score: 70 },
-                    { text: "No usamos CRM, todo se gestiona con hojas de cálculo o cuadernos sueltos.", score: 95 }
+                    { text: "Por menos de 400€. Cumple su función básica para navegar y escribir textos, pero es un equipo antiguo o de gama de entrada.", score: 1 },
+                    { text: "Entre 400€ y 1.200€. Es un buen equipo, rápido y fiable para el día a día.", score: 2 },
+                    { text: "Más de 1.200€. Uso maquinaria de alto rendimiento, pantallas profesionales o dispositivos de última generación.", score: 3 }
                 ]
             },
             {
                 id: 4,
-                pilar: "Control Operativo",
-                question: "Si quisieras ver hoy el rendimiento real, márgenes y costes de tu operación...",
+                dim: "Económica",
+                category: "Filosofía Financiera",
+                question: "Imagina que decides apuntarte a un gimnasio o club deportivo. ¿Qué modalidad de pago se adapta mejor a tu filosofía financiera actual?",
                 options: [
-                    { text: "Tengo un cuadro de mando unificado que me lo muestra en tiempo real.", score: 15 },
-                    { text: "Tardaría días en recopilar y procesar la información de forma manual.", score: 75 },
-                    { text: "No tengo visibilidad directa de las métricas exactas en mi día a día.", score: 90 }
+                    { text: "Busco la oferta mensual más económica disponible, aunque tenga restricciones de horario o instalaciones básicas.", score: 1 },
+                    { text: "Pago una mensualidad estándar en un buen sitio que me garantice comodidad y flexibilidad.", score: 2 },
+                    { text: "Prefiero pagar una membresía anual premium por adelantado o contratar un entrenador personal para asegurarme resultados sin perder el tiempo.", score: 3 }
                 ]
             },
             {
                 id: 5,
-                pilar: "Urgencia",
-                question: "¿Qué nivel de urgencia tienes para implementar automatización y optimizar la infraestructura de tu negocio?",
+                dim: "Económica",
+                category: "Valor del Orden",
+                question: "Si una suscripción digital de una herramienta de organización personal que usas a diario sube de precio 15€ al mes, ¿cuál es tu reacción inmediata?",
                 options: [
-                    { text: "Alta. Quiero implementar soluciones este mismo mes.", score: 100 },
-                    { text: "Media. Estoy evaluando soluciones para los próximos 60 días.", score: 50 },
-                    { text: "Baja. Solo estoy buscando investigar alternativas.", score: 20 }
+                    { text: "Me doy de baja de inmediato y busco una alternativa que sea 100% gratuita, aunque tenga que pasar mis datos manualmente.", score: 1 },
+                    { text: "Me molesta el incremento, reviso si realmente le saco partido y evalúo si la mantengo el próximo mes.", score: 2 },
+                    { text: "Ni lo noto o la mantengo sin dudarlo; si la herramienta me ahorra aunque sea media hora de desorden al mes, ya está pagada.", score: 3 }
+                ]
+            },
+            // DIMENSIÓN 2: PERFIL COGNITIVO Y LÓGICA DE HERRAMIENTAS
+            {
+                id: 6,
+                dim: "Cognitiva",
+                category: "Orden y Estructura",
+                question: "Cuando organizas las carpetas y archivos en tu ordenador o los papeles de tus facturas, ¿qué sistema utilizas?",
+                options: [
+                    { text: "Lo guardo casi todo en el \"Escritorio\" o en una carpeta general y luego utilizo el buscador cuando necesito encontrar algo.", score: 1 },
+                    { text: "Tengo carpetas principales por temáticas (Trabajo, Finanzas, Personal), aunque a veces dudo de dónde meter ciertos archivos.", score: 2 },
+                    { text: "Tengo una estructura jerárquica estricta con códigos, fechas o etiquetas visuales; cualquier persona podría encontrar lo que busca en mi equipo en 5 segundos.", score: 3 }
+                ]
+            },
+            {
+                id: 7,
+                dim: "Cognitiva",
+                category: "Lógica Secuencial",
+                question: "Imagina que vas a montar un mueble modular complejo en casa que viene completamente desmontado. ¿Cuál es tu procedimiento?",
+                options: [
+                    { text: "Abro la caja, esparzo las piezas y empiezo a armarlo de forma intuitiva. Solo miro las instrucciones si me sobran tornillos o algo no encaja.", score: 1 },
+                    { text: "Reviso el manual por encima para entender la idea general y voy consultando cada paso detalladamente mientras avanzo.", score: 2 },
+                    { text: "Antes de tocar una sola pieza, clasifico todos los tornillos por tamaño, cuento los paneles según el inventario del manual y sigo el orden lógico estricto de la guía.", score: 3 }
+                ]
+            },
+            {
+                id: 8,
+                dim: "Cognitiva",
+                category: "Planificación Temporal",
+                question: "¿Cómo gestionas habitualmente tu lista de tareas pendientes del día a día para que no se te olvide nada?",
+                options: [
+                    { text: "Lo apunto en pósits sueltos, cuadernos de notas o simplemente confío en mi memoria para ir resolviendo lo que va saliendo.", score: 1 },
+                    { text: "Utilizo una aplicación de notas en el móvil o un calendario digital básico donde anoto las citas importantes y recordatorios.", score: 2 },
+                    { text: "Utilizo un sistema de bloques de tiempo en el calendario o un tablero visual donde las tareas pasan por estados claros (Por hacer, En proceso, Completado). score", score: 3 }
+                ]
+            },
+            {
+                id: 9,
+                dim: "Cognitiva",
+                category: "Enfoque de Eficiencia",
+                question: "Si en tu trabajo actual te piden rellenar un informe diario con los mismos 10 datos idénticos todas las tardes, ¿qué es lo primero que pasa por tu mente?",
+                options: [
+                    { text: "Lo asumo como parte de mi rutina diaria; lo hago rápido para quitármelo de encima cuanto antes.", score: 1 },
+                    { text: "Pienso que es una pérdida de tiempo e intento crear una plantilla o truco básico en Excel para tardar la mitad.", score: 2 },
+                    { text: "Me obsesiono con buscar la forma de conectar la fuente de los datos directamente con el informe para que se autorellene solo sin que yo intervenga.", score: 3 }
+                ]
+            },
+            {
+                id: 10,
+                dim: "Cognitiva",
+                category: "Procesamiento de Datos",
+                question: "Cuando alguien te explica cómo llegar a un sitio nuevo que está en una zona complicada, ¿qué tipo de indicación prefieres?",
+                options: [
+                    { text: "\"Gira donde está la gasolinera grande, pasas dos calles y al lado de una cafetería con toldo azul ahí es\". Referencias visuales de toda la vida.", score: 1 },
+                    { text: "\"Sigue recto por la avenida principal durante un kilómetro y en la tercera rotonda toma la segunda salida a la derecha\". Datos de distancias y giros concretos.", score: 2 },
+                    { text: "\"Pásame la ubicación exacta por WhatsApp o las coordenadas para poner el GPS en el mapa\". Datos exactos de geolocalización.", score: 3 }
+                ]
+            },
+            // DIMENSIÓN 3: PERFIL PSICOLÓGICO Y RESILIENCIA OPERATIVA
+            {
+                id: 11,
+                dim: "Psicológica",
+                category: "Tolerancia al Fallo",
+                question: "Estás terminando un documento importante y, de repente, la pantalla se congela y el programa se cierra inesperadamente sin haber guardado los últimos 30 minutos de trabajo. ¿Cuál es tu reacción psicológica inicial?",
+                options: [
+                    { text: "Me invade el enfado o la frustración, cierro el ordenador y necesito apartarme un buen rato antes de volver a empezar desde cero.", score: 1 },
+                    { text: "Suspiro con resignación, vuelvo a abrir el programa esperando que haya una copia de autorrecuperación y empiezo a rehacerlo de memoria.", score: 2 },
+                    { text: "Mantengo la calma de inmediato; busco en las carpetas temporales del sistema el archivo de respaldo oculto para ver qué puedo rescatar antes de escribir nada.", score: 3 }
+                ]
+            },
+            {
+                id: 12,
+                dim: "Psicológica",
+                category: "Enfrentamiento Técnico",
+                question: "Cuando decides aprender a usar una aplicación o dispositivo tecnológico nuevo y una función no responde como tú esperas al primer intento, ¿qué haces?",
+                options: [
+                    { text: "Me desespero con facilidad, asumo que la tecnología es demasiado compleja para mí y prefiero pedirle ayuda a otra persona.", score: 1 },
+                    { text: "Sigo probando botones al azar un rato más y, si sigue sin funcionar, lo dejo aparcado para mirarlo en otro momento con más calma.", score: 2 },
+                    { text: "Aíslo el problema: leo la sección específica de ayuda, sigo los pasos uno a uno y desgloso el fallo hasta entender por qué no responde.", score: 3 }
+                ]
+            },
+            {
+                id: 13,
+                dim: "Psicológica",
+                category: "Manejo de Incertidumbre",
+                question: "En tus proyectos, trabajos o metas personales, ¿cómo manejas la incertidumbre de no saber exactamente cuánto tardarás en ver los resultados?",
+                options: [
+                    { text: "Me cuesta mantener la motivación; si no veo avances claros o recompensas en los primeros días, tiendo a perder el interés o cambiar de rumbo.", score: 1 },
+                    { text: "Me genera cierta ansiedad, pero me obligo a continuar avanzando paso a paso confiando en que el esfuerzo valdrá la pena a medio plazo.", score: 2 },
+                    { text: "Entiendo los procesos como sistemas de siembra y cosecha: me enfoco exclusivamente en ejecutar el plan diario con disciplina y confío plenamente en la inercia del método a largo plazo.", score: 3 }
+                ]
+            },
+            {
+                id: 14,
+                dim: "Psicológica",
+                category: "Improvisación Lógica",
+                question: "Imagina que estás siguiendo una receta de cocina paso a paso y descubres a mitad del proceso que te falta un ingrediente secundario importante. ¿Cómo lo resuelves?",
+                options: [
+                    { text: "Me agobio, detengo la receta por completo y cambio el menú por algo más sencillo para no complicarme la vida.", score: 1 },
+                    { text: "Salgo corriendo a la tienda más cercana a comprarlo o improviso un sustituto rápido cruzando los dedos para que salga bien.", score: 2 },
+                    { text: "Analizo la función del ingrediente faltante (espesante, endulzante, etc.) y busco un sustituto con la misma base lógica/química en mi despensa para adaptar la receta con precisión.", score: 3 }
+                ]
+            },
+            {
+                id: 15,
+                dim: "Psicológica",
+                category: "Sustitución de Creencias",
+                question: "Ante una crítica directa sobre la forma en que organizas tu trabajo o gestionas tus tareas diarias, ¿cuál es tu actitud mental subconsciente?",
+                options: [
+                    { text: "Me lo tomo como algo personal, me pongo a la defensiva o me desmotiva sentirme cuestionado.", score: 1 },
+                    { text: "Escucho con educación, aunque por dentro pienso que mi método me funciona bien a mí y raramente cambio mi forma de actuar.", score: 2 },
+                    { text: "Analizo la crítica con frialdad y escepticismo radical: si el argumento demuestra que su método es un 10% más eficiente que el mío, desecho mi sistema anterior sin ningún apego emocional.", score: 3 }
                 ]
             }
         ];
 
         let currentQuestionIndex = 0;
-        let userScores = [];
+        let answers = [];
 
         function startQuiz() {
             document.getElementById('step-landing').classList.add('hidden');
@@ -315,28 +561,34 @@
 
         function renderQuestion() {
             const container = document.getElementById('quiz-container');
-            const currentQuestion = quizQuestions[currentQuestionIndex];
+            const currentQ = quizQuestions[currentQuestionIndex];
             
             // Actualizar interfaz e indicadores de progreso
             const progress = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
             document.getElementById('progress-bar').style.width = `${progress}%`;
-            document.getElementById('progress-percentage').innerText = `${Math.round(progress)}% Completado`;
             document.getElementById('question-counter').innerText = `Pregunta ${currentQuestionIndex + 1} de ${quizQuestions.length}`;
+            
+            // Iconos e indicadores por dimensión
+            let dimColor = "text-brand-blue bg-brand-blue/10 border-brand-blue/20";
+            if(currentQ.dim === "Cognitiva") dimColor = "text-indigo-400 bg-indigo-500/10 border-indigo-500/15";
+            if(currentQ.dim === "Psicológica") dimColor = "text-emerald-400 bg-brand-emerald/10 border-brand-emerald/15";
+
+            document.getElementById('question-category').className = `px-2.5 py-1 rounded-full border flex items-center gap-1.5 ${dimColor}`;
+            document.getElementById('question-category').innerHTML = `
+                <span class="font-bold uppercase tracking-wider text-[10px]">${currentQ.dim}: ${currentQ.category}</span>
+            `;
 
             // Inyectar contenido de la pregunta
             container.innerHTML = `
-                <div class="space-y-6">
-                    <div class="space-y-1.5">
-                        <span class="text-[10px] font-bold tracking-wider text-brand-blue uppercase bg-brand-blue/10 px-2.5 py-1 rounded-full border border-brand-blue/15">${currentQuestion.pilar}</span>
-                        <h2 class="text-lg md:text-xl font-bold text-white leading-snug">${currentQuestion.question}</h2>
-                    </div>
+                <div class="space-y-6 animate-fade-in">
+                    <h2 class="text-lg md:text-xl font-bold text-white leading-snug">${currentQ.question}</h2>
                     <div class="space-y-3 pt-2">
-                        ${currentQuestion.options.map((option, idx) => `
-                            <button onclick="handleAnswer(${option.score})" class="w-full text-left p-4 rounded-xl border border-slate-800 bg-slate-900/20 hover:bg-slate-800/50 hover:border-brand-blue/60 transition duration-200 group flex items-start gap-3">
-                                <span class="h-5 w-5 rounded-full border border-slate-700 bg-slate-950 flex items-center justify-center text-[10px] font-bold text-slate-400 group-hover:border-brand-blue group-hover:text-white shrink-0 mt-0.5">
+                        ${currentQ.options.map((option, idx) => `
+                            <button onclick="handleAnswer(${option.score})" class="w-full text-left p-4 rounded-xl border border-slate-800 bg-slate-900/20 hover:bg-slate-850 hover:border-brand-blue/50 transition duration-200 group flex items-start gap-3">
+                                <span class="h-6 w-6 rounded-full border border-slate-700 bg-slate-950 flex items-center justify-center text-[11px] font-bold text-slate-400 group-hover:border-brand-blue group-hover:text-white shrink-0 mt-0.5">
                                     ${String.fromCharCode(65 + idx)}
                                 </span>
-                                <span class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">${option.text}</span>
+                                <span class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors leading-relaxed">${option.text}</span>
                             </button>
                         `).join('')}
                     </div>
@@ -345,7 +597,10 @@
         }
 
         function handleAnswer(score) {
-            userScores.push(score);
+            answers.push({
+                dim: quizQuestions[currentQuestionIndex].dim,
+                score: score
+            });
             
             if (currentQuestionIndex < quizQuestions.length - 1) {
                 currentQuestionIndex++;
@@ -359,23 +614,22 @@
             document.getElementById('step-quiz').classList.add('hidden');
             document.getElementById('step-loading').classList.remove('hidden');
 
-            const loadingPhrases = [
-                { title: "Calculando fugas operativas...", subtitle: "Analizando ineficiencias críticas de tiempo y costes." },
-                { title: "Verificando canales de atención...", subtitle: "Calculando la tasa de abandono telefónico fuera de horario." },
-                { title: "Estructurando hoja de ruta...", subtitle: "Diseñando tu plan de optimización con IA modular de LUCVEX." }
+            const phrases = [
+                { title: "Evaluando perfil cognitivo...", subtitle: "Mapeando lógica secuencial y resiliencia del consultor." },
+                { title: "Analizando perfil financiero...", subtitle: "Calculando coste de oportunidad y presupuesto de inversión." },
+                { title: "Estableciendo brecha con LUCVEX...", subtitle: "Calculando el gap técnico contra el perfil ideal certificado." }
             ];
 
-            let phraseIdx = 0;
-            const phraseInterval = setInterval(() => {
-                if (phraseIdx < loadingPhrases.length) {
-                    document.getElementById('loading-title').innerText = loadingPhrases[phraseIdx].title;
-                    document.getElementById('loading-subtitle').innerText = loadingPhrases[phraseIdx].subtitle;
-                    phraseIdx++;
+            let index = 0;
+            const interval = setInterval(() => {
+                if (index < phrases.length) {
+                    document.getElementById('loading-title').innerText = phrases[index].title;
+                    index++;
                 }
-            }, 1000);
+            }, 1100);
 
             setTimeout(() => {
-                clearInterval(phraseInterval);
+                clearInterval(interval);
                 showResults();
             }, 3500);
         }
@@ -384,12 +638,88 @@
             document.getElementById('step-loading').classList.add('hidden');
             document.getElementById('step-results').classList.remove('hidden');
 
-            // Calcular el promedio ponderado de ineficiencia
-            const totalScore = userScores.reduce((acc, curr) => acc + curr, 0);
-            const averageScore = Math.round(totalScore / userScores.length);
+            // Clasificación de dimensiones
+            let econScore = 0;
+            let cognScore = 0;
+            let psycScore = 0;
+
+            answers.forEach(ans => {
+                if(ans.dim === "Económica") econScore += ans.score;
+                if(ans.dim === "Cognitiva") cognScore += ans.score;
+                if(ans.dim === "Psicológica") psycScore += ans.score;
+            });
+
+            const totalScore = econScore + cognScore + psycScore;
+
+            // Renderizado de datos del gráfico
+            document.getElementById('total-score-display').innerText = totalScore.toString().padStart(2, '0');
             
-            // Inyectar el score final calculado de forma dinámica
-            document.getElementById('final-score').innerText = `${averageScore}%`;
+            // Textos de puntaje por dimensión
+            document.getElementById('economic-score-text').innerText = `${econScore} / 15`;
+            document.getElementById('cognitive-score-text').innerText = `${cognScore} / 15`;
+            document.getElementById('psychology-score-text').innerText = `${psycScore} / 15`;
+
+            // Escala a porcentaje para las barras (15 puntos = 100%)
+            document.getElementById('bar-economic-user').style.width = `${(econScore / 15) * 100}%`;
+            document.getElementById('bar-cognitive-user').style.width = `${(cognScore / 15) * 100}%`;
+            document.getElementById('bar-psychology-user').style.width = `${(psycScore / 15) * 100}%`;
+
+            let badge = document.getElementById('badge-classification');
+            let interpretation = document.getElementById('gap-interpretation-text');
+
+            // Lógica persuasiva basada en el score (Segmentación High-Ticket)
+            if (totalScore >= 15 && totalScore <= 25) {
+                badge.innerText = "Perfil Inicial / Operativo";
+                badge.className = "block text-[11px] font-bold mt-2 px-2.5 py-1 rounded-full bg-blue-500/10 text-brand-blue border border-brand-blue/20";
+                interpretation.innerHTML = `
+                    Presentas una mentalidad enfocada en la ejecución del día a día, pero estás sufriendo de <strong class="text-white">alta saturación por tareas manuales</strong> que no te dejan crecer profesionalmente. Tu perfil de salida requiere una nivelación de infraestructura técnica básica. 
+                    <br><br>
+                    La certificación académica de <strong class="text-white">LUCVEX</strong> es el vehículo ideal para transformar tu mentalidad hacia la sistematización y prepararte de inmediato para cobrar altas tarifas solucionando estas ineficiencias para otras empresas.
+                `;
+            } else if (totalScore >= 26 && totalScore <= 36) {
+                badge.innerText = "Perfil de Transición Eficiente";
+                badge.className = "block text-[11px] font-bold mt-2 px-2.5 py-1 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/15";
+                interpretation.innerHTML = `
+                    Posees una <strong class="text-white">excelente base analítica y lógica</strong>. Comprendes de manera intuitiva las ineficiencias de los flujos de trabajo pero te falta dominar la metodología formal para monetizar esta habilidad. Tu perfil cognitivo está preparado para asimilar arquitecturas avanzadas.
+                    <br><br>
+                    Durante la formación aprenderás a estructurar de manera comercial soluciones de alto valor como Recepción Inteligente, Integración CRM y Centros de Mando, logrando escalar tus tarifas profesionales con rapidez.
+                `;
+            } else {
+                badge.innerText = "Cliente Ideal High-Ticket";
+                badge.className = "block text-[11px] font-bold mt-2 px-2.5 py-1 rounded-full bg-brand-emerald/10 text-brand-emerald border border-brand-emerald/25";
+                interpretation.innerHTML = `
+                    <strong class="text-white">Perfil Avanzado de Alta Compatibilidad.</strong> Cuentas con la infraestructura mental, la resiliencia y el orden lógico idóneo para certificarte bajo la firma de <strong class="text-white">LUCVEX</strong>. Tu coste de oportunidad temporal indica que requieres aceleración técnica por encima de formación teórica genérica.
+                    <br><br>
+                    La certificación actuará como el acelerador para lanzar tu propia firma de consultoría y auditoría. Con este perfil, la probabilidad de cerrar proyectos de <strong class="text-brand-emerald font-semibold">2.500€ a 5.000€</strong> desde las primeras semanas es sumamente elevada.
+                `;
+            }
+
+            // Inicializar el calculador de ingresos interactivo
+            initCalculator();
+        }
+
+        function initCalculator() {
+            const sliderProj = document.getElementById('slider-projects');
+            const sliderPrice = document.getElementById('slider-price');
+            
+            const dispProj = document.getElementById('slider-projects-val');
+            const dispPrice = document.getElementById('slider-price-val');
+            const dispResult = document.getElementById('calc-result-display');
+
+            function calculate() {
+                const projVal = parseInt(sliderProj.value);
+                const priceVal = parseInt(sliderPrice.value);
+                
+                dispProj.innerText = `${projVal} ${projVal === 1 ? 'Proyecto' : 'Proyectos'}`;
+                dispPrice.innerText = `${priceVal.toLocaleString('es-ES')} €`;
+                
+                const totalIncome = projVal * priceVal;
+                dispResult.innerText = `${totalIncome.toLocaleString('es-ES')} €`;
+            }
+
+            sliderProj.addEventListener('input', calculate);
+            sliderPrice.addEventListener('input', calculate);
+            calculate();
         }
     </script>
 </body>
